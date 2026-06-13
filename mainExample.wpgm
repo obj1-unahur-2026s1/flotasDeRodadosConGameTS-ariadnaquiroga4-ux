@@ -1,6 +1,6 @@
 import wollok.game.*
 
-import example.pepita
+import example.*
 
 program PepitaGame {
 	game.title("Pepita")

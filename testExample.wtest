@@ -1,9 +1,47 @@
-import example.pepita
+import example.*
 
-describe "group of tests for pepita" {
+describe "teste etapa 1" {
 
-  test "pepita has initial energy" {
-    assert.equals(100, pepita.energy())
+  test "dos dependencias" {
+    const deportes new dependencia (empleados = 45)
+    const cultura new dependencia (empleados = 31)
+    const cachito new chevroletCorsa(color = "rojo")
+    deportes.agregarAFlota(cachito)
+    deportes.agregarAFlota(chevroletCorsa.color() == "azul")
+    deportes.agregarAFlota(chevroletCorsa.color() == "verde")
+    deportes.agregarAFlota(renaultKwid)
+    renaultKwid.hayTanque()
+    const auto new autosEspeciales (capacidad = 5 , velocidadMaxima = 160 , peso = 1200 , color = "beige")
+    deportes.agregarAFlota(auto)
+    cultura.agregarAFlota(cachito)
+    cultura.agregarAFlota(renaultKwid)
+    cultura.agregarAFlota(renaultKwid)
+    renaultKwid.hayTanque()
+    renaultKwid.hayTanque()
+    cultura.agregarAFlota(renaultKwid)
+    renaultKwid.noHayTanque()
+    const laTrafic new trafic(interior = interiorPopular , motor = motorBataton)
+    cultura.agregarAFlota(laTrafic)
+    assert.equals(00, deportes.pesoTotalFlota())
+    assert.that(deportes.estaBienEquipada())
+    assert.equals(00, deportes.capacidadTotalEnColor("azul"))
+    assert.equals(00, deportes.colorDeRodadoMasRapido())
+    assert.notThat(deportes.esGrande())
+    assert.equals(00, deportes.capacidadFaltante())
+  }
+
+  test "cachito puede satisfacer un pedido" {
+    const cachito new chevroletCorsa(color = "rojo")
+    pedidos.cantPasajeros() == 4
+    pedidos.coloresIncompatibles == ["azul" , "negro"]
+    assert.that(pedidos.puedeSatisfacerUnPedido(cachito))
+
+  }
+  test "cachito no puede satisfacer un pedido" {
+    const cachito new chevroletCorsa(color = "rojo")
+    pedidos.coloresIncompatibles == ["rojo"]
+    pedidos.cantPasajeros() == 6
+    assert.notThat(pedidos.puedeSatisfacerUnPerdido(cachito))
   }
 
 }
